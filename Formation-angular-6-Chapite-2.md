@@ -24,6 +24,7 @@ la fusion demarche de css : choisir le plus grand valeur
 
 5. CSS selector : simple/class/attribut/sedo selector/selector id/attribut style/
 il faut choisir le poids plus léger
+
 |selector |!important| attribut style | selector ID | sedo selector| class attribut| simple | poid|
 |---------|----------|----------------|-------------|--------------|---------------|--------|-----|
 |h1|0|0|0|0|0|1|poids|
